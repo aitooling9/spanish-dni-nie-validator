@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spanish-dni-nie-validator"
+version = "0.1.0"
+description = "Validate Spanish DNI and NIE identity numbers by checking the control letter. Tiny, offline, no dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["dni", "nie", "spain", "id-verification", "kyc", "validation", "checksum"]
+
+[project.scripts]
+dni-nie = "dni_nie.__main__:main"
+
+[tool.setuptools]
+packages = ["dni_nie"]
